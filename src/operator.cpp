@@ -18,7 +18,8 @@ void Operator::start()
 
 void Operator::handle_cmd()
 {
-    printf("%s> ", m_cfg_mgr.getPromptString());
+    printf("%s>\n", m_cfg_mgr.getPromptString());
+    fflush(stdout);
 
     char cmd[120];
     if (fgets(cmd, sizeof(cmd), stdin) == nullptr)
